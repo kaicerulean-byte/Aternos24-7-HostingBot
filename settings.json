@@ -6,8 +6,8 @@
     "type": "offline"
   },
   "server": {
-    "ip": "survivalworld-dRNF.aternos.me",
-    "port": 44019,
+    "ip": "noscopehro0.aternos.me:51898",
+    "port": 51898,
     "version": "",
     "try-creative": false
   },
